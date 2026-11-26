@@ -25,10 +25,10 @@ The dataset records a full 6-month period from **`01/06/2025` to `30/11/2025`**,
 - **User Groups in the Branch:**
   - **Store Staff & Suppliers:** Required to use the app for safety and shift monitoring.
   - **App Customers (`repeat_customer` / `one_time_customer`):** Receive discounts and appear in both `geolocation` and `log_sales`.
-  - **Non-Paying Visitors (`not_paying`):** Family members shopping together or visitors who left without buying — appear in `geolocation`, but do **not** appear in `log_sales`.
-  - **Non-App Customers (`no_phone`):** Shoppers who pay at checkout without installing the app — appear in `log_sales` (with `NULL` values for `customer_id` and `dwell_minutes`), and do **not** appear in `geolocation`.
+  - **Non-Paying Visitors (`not_paying`):** Family members shopping together or visitors who left without buying; they appear in `geolocation`, but do **not** appear in `log_sales`.
+  - **Non-App Customers (`no_phone`):** Shoppers who pay at checkout without installing the app; they appear in `log_sales` (with `NULL` values for `customer_id` and `dwell_minutes`), and do **not** appear in `geolocation`.
 - **Official Store Hours & Supply Schedule:**
-  - Sun–Tue: `07:30–21:00` | Wed–Thu: `07:30–22:00` | Friday: `07:00–15:00` | Saturday & Official Holidays: Closed.
+  - Sun-Tue: `07:30-21:00` | Wed-Thu: `07:30-22:00` | Friday: `07:00-15:00` | Saturday & Official Holidays: Closed.
   - Regular supplier deliveries arrive on **Mondays and Thursdays around `06:00` AM** (before store opening).
 
 ---
@@ -68,8 +68,8 @@ The dataset records a full 6-month period from **`01/06/2025` to `30/11/2025`**,
 4. **Payroll Audit:** Identify dates with zero store activity, peak anomaly dates, and mid-week holiday eve operating hours for the payroll controller.
 
 ### Part 4: Statistical Models & Linear Regression
-1. **Regression 1 — Weekly Customer Growth:** Weekly `Unique Customers` (Dependent Variable `Y`) vs. Week Number (Independent Variable `X`).
-2. **Regression 2 — Value of Dwell Time:** Purchase Amount / `Average Basket Size` (Dependent Variable `Y`) vs. `Dwell Time` in minutes (Independent Variable `X`), including a calculated ratio metric between stay duration and spend.
+1. **Regression 1 (Weekly Customer Growth):** Weekly `Unique Customers` (Dependent Variable `Y`) vs. Week Number (Independent Variable `X`).
+2. **Regression 2 (Value of Dwell Time):** Purchase Amount / `Average Basket Size` (Dependent Variable `Y`) vs. `Dwell Time` in minutes (Independent Variable `X`), including a calculated ratio metric between stay duration and spend.
 3. **Model Evaluation:** Calculate and explain `Pearson Correlation`, `R-squared` (`R²`), and `P-value` (`Statistical Significance`), plot `Trend Lines`, provide profit-growth recommendations, and suggest additional external variables for future analysis.
 
 ### Part 5: Looker Studio Dashboard & Executive Presentation

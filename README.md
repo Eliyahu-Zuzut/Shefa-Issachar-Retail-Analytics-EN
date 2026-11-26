@@ -16,7 +16,7 @@
 ## 1. Project Overview & Business Challenge
 This is an end-to-end retail data analytics and business intelligence (`BI`) project built for the **Yavne Branch** of the **"Shefa Issachar"** supermarket chain following the launch of its location-based mobile app, **"Shefa BaKafa"**.
 
-The study analyzes **6 full months of store operations (`01/06/2025` to `30/11/2025`)** — **183 calendar days**, split into **151 active operating days** and **32 closed days** (26 Saturdays plus 6 official mid-week Jewish holidays).
+The study analyzes **6 full months of store operations (`01/06/2025` to `30/11/2025`)**, totaling **183 calendar days**, split into **151 active operating days** and **32 closed days** (26 Saturdays plus 6 official mid-week Jewish holidays).
 
 ### Core Objectives
 1. **Customer Segmentation & Basket Behavior:** Profile shopper groups, identify the core revenue drivers, and measure `Organic Growth` vs. `Growth Ceiling`.
@@ -47,18 +47,18 @@ The study analyzes **6 full months of store operations (`01/06/2025` to `30/11/2
 
 ### B. Dwell Time Value (`+7.41 ILS / min`) & "The Missing Butchery Opportunity"
 - `Linear Regression` confirms that **each extra minute spent in the store raises the basket by `+7.41 ILS`** (`R² = 0.9991`, `P-value = 0.0000`).
-- Indoor `GPS` analysis revealed **0 customer pings inside the `BUTCHERY` zone** despite 4 full-time butchers on shift — customers stay concentrated in the main supermarket aisles (`968,850` zone pings).
+- Indoor `GPS` analysis revealed **0 customer pings inside the `BUTCHERY` zone** despite 4 full-time butchers on shift, while customers stay concentrated in the main supermarket aisles (`968,850` zone pings).
 - **Recommendation:** Trigger location-based `Push Promotions` inviting shoppers to visit deep-store zones (`Butchery` and `Bakery`) to extend shopping routes and lift basket size.
 
 ### C. Cashier Shift Allocation & Self-Checkout Stations
 - Service-time modeling (`3.66 min` per app customer; `2.04 min` per non-app customer with a `20%` buffer) sets a standard capacity of **17 customers/hour per cashier**.
-- Midday windows (`12:00–16:00`) run with up to `3.5` surplus cashiers, whereas severe `Bottlenecks` occur on **Friday afternoons (`13:00–14:00`)** (`7` cashiers required vs. `4.4` staffed) and **Thursday evenings (`19:00–21:00`)**.
+- Midday windows (`12:00-16:00`) run with up to `3.5` surplus cashiers, whereas severe `Bottlenecks` occur on **Friday afternoons (`13:00-14:00`)** (`7` cashiers required vs. `4.4` staffed) and **Thursday evenings (`19:00-21:00`)**.
 - **Recommendation:** Reallocate shifts from quiet midday hours to Thursday evenings and Fridays, and deploy **4 `Self-Checkout` stations** to absorb small impulse baskets (`Cash` & `Mobile Pay`).
 
 ### D. Supply Chain, Weather Impact & Payroll Audit
-- **Supply Chain Alerts:** Detected **3 open Thursdays** (`26/06`, `07/08`, `27/11/2025`) with **zero supplier deliveries**, risking weekend stockouts — recommended automated `06:30 AM` warehouse alerts.
+- **Supply Chain Alerts:** Detected **3 open Thursdays** (`26/06`, `07/08`, `27/11/2025`) with **zero supplier deliveries**, risking weekend stockouts; recommended automated `06:30 AM` warehouse alerts.
 - **Weather & Security Sensitivity:** Stormy/rainy days cut transactions by **-15.0%** and revenue by **-11.9%**, while heatwaves raise transactions by **+4.1%**. The single highest-revenue day (`13/06/2025`, **210,165 ILS**) matched the outbreak of *Operation Rising Lion*.
-- **Payroll Audit:** Holiday closures recorded `0` pings (holiday pay only), while **5 mid-week holiday eves** logged transactions until `19:38` and staff pings until `22:00` — flagged for payroll overtime verification.
+- **Payroll Audit:** Holiday closures recorded `0` pings (holiday pay only), while **5 mid-week holiday eves** logged transactions until `19:38` and staff pings until `22:00`, which were flagged for payroll overtime verification.
 
 ---
 
@@ -66,7 +66,7 @@ The study analyzes **6 full months of store operations (`01/06/2025` to `30/11/2
 
 | Model Metric | Regression 1: Weekly Unique Customers (`Y`) vs. Week (`X`) | Regression 2: Avg Basket Size (`Y`) vs. Dwell Time Bin (`X`) |
 | :--- | :--- | :--- |
-| **Sample Size** | `26` full operating weeks | `15` 10-minute dwell bins (`0–9` to `140–149 min`) |
+| **Sample Size** | `26` full operating weeks | `15` 10-minute dwell bins (`0-9` to `140-149 min`) |
 | **Regression Equation** | `Y = -0.2451 * X + 388.96` | `Y = 7.4134 * X + 70.02` |
 | **Pearson `r`** | `-0.4288` (weak trend) | `0.9995` (near-perfect positive correlation) |
 | **Goodness of Fit (`R²`)** | **`0.1839`** (`18.4%` variance explained) | **`0.9991`** (`99.91%` variance explained) |
@@ -79,14 +79,14 @@ The study analyzes **6 full months of store operations (`01/06/2025` to `30/11/2
 
 🔗 **[Open Live Dashboard (`Looker Studio`)](https://datastudio.google.com/reporting/f222029d-9779-4edf-826c-84a2a2af7fbd)** • 📄 **[Download Full 4-Page Dashboard (`PDF`)](dashboard/Shefa_BaKafa_Executive_Dashboard_EN.pdf)**
 
-### Page 1 — `Welcome` Cover
-Opening executive slide introducing the **"Shefa BaKafa"** analytics story (`"Without data, you are just another person with an opinion... The Full Picture into a Complete Story"` — *Shira Steinbuch (Bossga)*).
+### Page 1: `Welcome` Cover
+Opening executive slide introducing the **"Shefa BaKafa"** analytics story (`"Without data, you are just another person with an opinion... The Full Picture into a Complete Story"`, *Shira Steinbuch (Bossga)*).
 
 ![Page 1 - Welcome Cover](dashboard/images/cover_page_en.png)
 
 ---
 
-### Page 2 — `Customer Tracking` (`Customer Tracking & Store Traffic Monitoring`)
+### Page 2: `Customer Tracking` (`Customer Tracking & Store Traffic Monitoring`)
 
 | Executive KPI (`Customer Tracking`) | Verified Value | Quality & Loyalty KPI | Verified Value |
 | :--- | :--- | :--- | :--- |
@@ -98,13 +98,13 @@ Opening executive slide introducing the **"Shefa BaKafa"** analytics story (`"Wi
 | `Weekly Frequency (DAU/WAU)` | **46.70%** | `GPS Reception Rate (%)` | **44.80%** (`+4.80%` vs `40%` target) |
 
 - **10 Interactive Filters:** `Select date range`, `User Group`, `Role / Segment`, `Store Area`, `GPS Accuracy`, `Day of Week`, `Week Number`, `Month`, `Hour`, and `Day / Event Type`.
-- **Visual Highlights:** Hourly Store Activity Heatmap (`Sunday`–`Friday`, `05:00`–`23:00`), Weekly Unique Active Customers scatter/trend, Store Visitors Pie (`70.5%` Paying Customers, `25.6%` Non-Paying Visitors, `~4%` Branch Staff), and GPS Pings by Store Area (`Supermarket Floor`: **968,850**; `Cash Registers`: **121,154**; `Parking Lot`: **91,290**; `Butchery`: **60,458**; `Head Office`: **29,408**; `Warehouse`: **1,115**).
+- **Visual Highlights:** Hourly Store Activity Heatmap (`Sunday`-`Friday`, `05:00`-`23:00`), Weekly Unique Active Customers scatter/trend, Store Visitors Pie (`70.5%` Paying Customers, `25.6%` Non-Paying Visitors, `~4%` Branch Staff), and GPS Pings by Store Area (`Supermarket Floor`: **968,850**; `Cash Registers`: **121,154**; `Parking Lot`: **91,290**; `Butchery`: **60,458**; `Head Office`: **29,408**; `Warehouse`: **1,115**).
 
 ![Page 2 - Customer Tracking & Store Traffic Monitoring](dashboard/images/screen1_customer_tracking.png)
 
 ---
 
-### Page 3 — `Revenue Metrics` (`Revenue Overview & Payment Methods`)
+### Page 3: `Revenue Metrics` (`Revenue Overview & Payment Methods`)
 
 | Financial KPI (`Revenue Metrics`) | Verified Value | Behavior & Efficiency KPI | Verified Value |
 | :--- | :--- | :--- | :--- |
@@ -121,7 +121,7 @@ Opening executive slide introducing the **"Shefa BaKafa"** analytics story (`"Wi
 
 ---
 
-### Page 4 — `Expansion Map` (`Supermarket Density vs. Population & Expansion Opportunities`)
+### Page 4: `Expansion Map` (`Supermarket Density vs. Population & Expansion Opportunities`)
 
 | National Expansion KPI | Verified Value | City Tier Classification (`101` Cities > 20k) | City Count |
 | :--- | :--- | :--- | :--- |
@@ -129,7 +129,7 @@ Opening executive slide introducing the **"Shefa BaKafa"** analytics story (`"Wi
 | `Total Supermarkets in Israel` | **2,178** | `Opportunity 0 Supermarkets` | **22** |
 | `Cities > 20,000 Residents` | **101** | `Green Light to Open` | **18** |
 | `Avg Supermarkets per 10k Residents` | **1.6** | `Competitive Market` (Saturated) | **12** |
-| — | — | `Competition Trap` (Do Not Open) | **1** |
+| | | `Competition Trap` (Do Not Open) | **1** |
 
 - **4 Interactive Filters:** `Select Locality (Map)`, `Has Supermarkets?`, `Recommendation`, and `City (>20k Residents)`.
 - **Visual Highlights:** National `Google Maps` bubble layer (`1,269` localities sized by store count and colored by presence), horizontal bar chart by recommendation tier, and a color-coded `101`-city expansion table translated cleanly into English via component-level `CASE` `Calculated Fields` (`Zikhron Ya'akov`, `Yokneam Illit`, `Yehud-Monosson`, `Yavne`, etc.).
