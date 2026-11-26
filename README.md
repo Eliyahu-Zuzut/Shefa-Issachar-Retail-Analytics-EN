@@ -5,10 +5,10 @@
 
 🔗 **[Open Interactive Live `Looker Studio` Dashboard](https://datastudio.google.com/reporting/f222029d-9779-4edf-826c-84a2a2af7fbd)**  
 📊 **[View Full 4-Page Exported Dashboard (`PDF`)](dashboard/Shefa_BaKafa_Executive_Dashboard_EN.pdf)**  
-📄 **[Read the Full Executive & Technical Report (`PDF`, 12 Pages)](report/Shefa_Issachar_Analytics_Report_Eliyahu_Zuzut_EN.pdf)**  
+📄 **[Read the Full Executive & Technical Report ](report/Shefa_Issachar_Analytics_Report_Eliyahu_Zuzut_EN.pdf)**  
 💻 **[Inspect the Complete `BigQuery SQL` Script](sql/Shefa_Issachar_SQL_Queries_EN.sql)**  
 🐍 **[Explore the `Python` Jupyter Notebook](notebooks/Python_Solution_Eliyahu_Zuzut_EN.ipynb)**  
-📽️ **[View the Executive Presentation (`PDF`, 8 Slides)](presentation/Shefa_Issachar_Yavne_Presentation_EN.pdf)**  
+📽️ **[View the Executive Presentation ](presentation/Shefa_Issachar_Yavne_Presentation_EN.pdf)**  
 🌐 **[Hebrew Edition Repository (`Shefa-Issachar-Retail-Analytics-HE`)](https://github.com/Eliyahu-Zuzut/Shefa-Issachar-Retail-Analytics-HE)**
 
 ---
